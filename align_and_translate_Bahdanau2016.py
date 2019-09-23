@@ -1,6 +1,7 @@
 # Implementation based on paper NEURAL MACHINE TRANSLATION BY JOINTLY LEARNING TO ALIGN AND TRANSLATE
 # https://arxiv.org/abs/1409.0473
 
+import utils.session
 import torch
 import torch.nn as nn
 from torch.nn.utils.rnn import pad_sequence, pack_padded_sequence, pad_packed_sequence
